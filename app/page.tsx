@@ -5,6 +5,9 @@ import { Hero } from "@/component/Hero";
 import { LogoTicker } from "@/component/LogoTicker";
 import { ProductShow } from "@/component/ProductShow";
 import { Pricing } from "@/component/Pricing";
+import { Testimonials } from "@/component/Testimonials";
+import { Signup } from "@/component/SignUp";
+import { Footer } from "@/component/Footer";
 
 export default function Home() {
   return (
@@ -22,6 +25,15 @@ export default function Home() {
       </div>
       <div>
         <Pricing/>
+      </div>
+      <div>
+        <Testimonials/>
+      </div>
+      <div>
+        <Signup/>
+      </div>
+      <div>
+        <Footer/>
       </div>
     </div>
   );

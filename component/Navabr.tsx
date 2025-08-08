@@ -13,13 +13,13 @@ import {
 } from "@/components/ui/menubar"
 export const Navbar=()=>{
     return (
-        <div className="sticky top-0 z-10 border-b-2 border-black  backdrop-blur-md flex justify-between">
+        <div className="sticky top-0 z-10   backdrop-blur-md flex justify-between">
 <div className="p-2 pl-10"> <Image src={"/logosaas.png"} width={50} height={10} alt="failed to load" /></div>
 <div className="flex gap-4 justify-center items-center p-2  text-white">
-    <div className="w-full hidden md:visible  ">
+    <div className="w-full hidden md:block  ">
 
   
-    <Menubar className="bg-gray-900 p-4 border-black border-4   ">
+    <Menubar className="p-4 bg-transparent border-2   ">
   <MenubarMenu>
     <MenubarTrigger className="font-extralight text-md">About</MenubarTrigger>
     <MenubarContent>
